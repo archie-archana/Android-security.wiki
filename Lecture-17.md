@@ -40,6 +40,7 @@ git clone https://github.com/kudelskisecurity/cdf.git
 First build the cdf binary.
 make
 
+![image](https://github.com/archie-archana/Android-security/assets/140914702/18ce5fda-81b0-40fb-b00f-118405c538e8)
 
  make examples-all
 will build all the examples.
@@ -48,8 +49,9 @@ while
 
 make examples-go
 will only build the Go examples.
+![image](https://github.com/archie-archana/Android-security/assets/140914702/9cfb7ddc-03ff-402b-874e-7c9ca6d45ab4)
 
-image
+
 
 make test
 will run unit tests (of CDF).
@@ -62,8 +64,8 @@ You may then try an example such as the rsaenc interface against the RSA OAEP Go
 cdf rsaenc /examples/oaep_rsa2048_go /examples/oaep_rsa2048_cryptopp
 This command will perform various tests specific to the rsaenc interface.
 
-image
+![image](https://github.com/archie-archana/Android-security/assets/140914702/b909f227-9fa3-4ddf-8432-70f1717e0e07)
 
-image
+![image](https://github.com/archie-archana/Android-security/assets/140914702/8638a8be-f8c4-41ec-bd6e-c5c7ac301b58)
 
 In this example, CDF should complain about the maximum public exponent size the Go implementation support: if we check its code we can see the public exponent is being stored as a normal integer, whereas in CryptoPP (and most other implementations), it is stored as a big integer. This is however by design and will likely not be changed.
